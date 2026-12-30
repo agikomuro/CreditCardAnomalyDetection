@@ -1,0 +1,6 @@
+# 資料集太大不入 git，請自行下載：
+# curl -L -o creditcard.csv https://storage.googleapis.com/download.tensorflow.org/data/creditcard.csv
+creditcard.csv
+venv/
+__pycache__/
+*.pyc
